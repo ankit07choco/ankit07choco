@@ -16,7 +16,6 @@
 
 > Curious developer, project builder, and competitive player. I enjoy solving problems, experimenting with technology, and improving through consistent practice.
 
-
 - 🎓 Computer Science & Engineering student
 - 💻 Interested in software development, Python, databases, and web technologies
 - 🔭 Building projects and learning by doing
@@ -41,6 +40,22 @@ A project exploring ways to help users evaluate claims and check information, wi
 - Python · FastAPI · SQLite · NLP basics · OCR
 - Repository: [FactShield](https://github.com/ankit07choco/factShiled)
 
+### 🔨 Auction Arena
+**Web-based player auction platform**
+
+An auction-style web project inspired by competitive gaming, featuring player/team auction flows and bidding logic.
+
+- HTML · CSS · JavaScript · Firebase
+- Designed around team-building, bidding, and auction-state management
+
+### 🌦️ WeatherX
+**Weather information project**
+
+A weather-focused application designed to make weather information easy to check through a simple interface.
+
+- Weather-focused UI and app functionality
+- Project: WeatherX
+
 > More projects will be featured here as they are polished and documented.
 
 
@@ -49,7 +64,7 @@ A project exploring ways to help users evaluate claims and check information, wi
 | Insignia | Achievement | Record |
 |:--:|:--|:--|
 | 🧠 | **PROBLEM SOLVER** | Practicing programming fundamentals, CS concepts, and debugging |
-| 🧰 | **PROJECT BUILDER** | Created FactShield and explored practical software development |
+| 🧰 | **PROJECT BUILDER** | Created FactShield, Auction Arena, and WeatherX |
 | 🎓 | **ACADEMIC PROTOCOL** | Pursuing Computer Science & Engineering |
 | 🎯 | **RANKED OPERATIVE** | Reached Immortal rank in VALORANT |
 | 🏁 | **TEAM COMPETITOR** | Participated in organized VALORANT tournaments with a team |
@@ -62,7 +77,6 @@ A project exploring ways to help users evaluate claims and check information, wi
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit07choco&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4655&icon_color=FF4655&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choco&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Top languages" />
 </div>
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ankit07choco&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
 </div>
@@ -84,7 +98,6 @@ A project exploring ways to help users evaluate claims and check information, wi
   <img src="https://img.shields.io/badge/AGENTS-FADE%20%7C%20SOVA-171717?style=for-the-badge" />
   <img src="https://img.shields.io/badge/RANK-MILESTONE%20IMMORTAL-FF4655?style=for-the-badge" />
 </div>
-
 
 **Playstyle:** information first, coordinated decisions, and making space for the team.
 
