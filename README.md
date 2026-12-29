@@ -24,7 +24,7 @@
 ## 02 / TECH STACK
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode&theme=dark" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode&theme=dark" alt="Technology stack" />
 </div>
 
 ## 03 / SELECTED PROJECTS
