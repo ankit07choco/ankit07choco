@@ -36,7 +36,7 @@
       <p><strong>Misinformation analysis and fact-checking platform</strong></p>
       <p>A project exploring ways to help users evaluate claims and verify information using text and image-based inputs.</p>
       <p><strong>Stack:</strong> Python · FastAPI · SQLite · NLP basics · OCR</p>
-      <a href="https://github.com/ankit07choko/factShiled">
+      <a href="https://github.com/ankit07choco/factShiled">
         <img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" />
       </a>
     </td>
@@ -85,17 +85,16 @@ _Additional projects will be added as they are refined and documented._
 ## 06 / GITHUB ACTIVITY
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit07choko&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4655&icon_color=FF4655&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choko&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Most used languages" />
+  <img src="https://ghchart.rshah.org/FF4655/ankit07choco" alt="GitHub contribution graph" width="100%" />
 </div>
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ankit07choko&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=ankit07choco&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
 </div>
 
 ## 07 / LET'S CONNECT
 
 <div align="center">
-  <a href="https://github.com/ankit07choko">
+  <a href="https://github.com/ankit07choco">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
