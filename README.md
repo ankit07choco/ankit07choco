@@ -80,13 +80,26 @@ _Additional projects will be added as they are refined and documented._
   <img src="https://streak-stats.demolab.com?user=ankit07choco&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
 </div>
 
-## 07 / CONNECT
+## 07 / LET'S CONNECT
 
 <div align="center">
-  <a href="https://github.com/ankit07choco"><img src="https://img.shields.io/badge/GitHub-ankit07choco-FF4655?style=for-the-badge&logo=github&logoColor=white&labelColor=111318" alt="GitHub profile" /></a>
+  <a href="https://github.com/ankit07choco">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ankit-chakraborty-738523246/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/ankitdotdmg/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </div>
 
 <div align="center">
+  <br/>
+  <i>Have an idea or want to collaborate? Feel free to reach out.</i>
+  <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=rect&color=FF4655&height=3&section=footer" width="100%" />
   <sub>DESIGN / DISCIPLINE / DEVELOPMENT — ALWAYS MOVING FORWARD.</sub>
 </div>
