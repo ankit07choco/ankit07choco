@@ -1,115 +1,92 @@
-<!-- VALORANT-INSPIRED PROFILE README | Crimson / Black -->
+<!-- CRIMSON / GRAPHITE PROFILE THEME -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=ANKIT%20CHAKRABORTY&fontSize=36&fontColor=FF4655&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20CSE%20%7C%20Competitive%20Gamer&descAlignY=60&descSize=16" width="100%" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=FF4655&center=true&vCenter=true&width=650&lines=BUILDING+PROJECTS+%7C+LEARNING+EVERY+DAY;PYTHON+%7C+JAVA+%7C+WEB+TECH;INITIATOR+MAIN+%7C+FADE+%26+SOVA" alt="Typing intro" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B0D12,171B24&height=190&section=header&text=ANKIT%20CHAKRABORTY&fontSize=38&fontColor=FF4655&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CSE%20STUDENT&descAlignY=62&descSize=15" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=FF4655&center=true&vCenter=true&width=700&lines=BUILDING+WITH+PURPOSE.;LEARNING.+BUILDING.+IMPROVING.;PYTHON+%7C+JAVA+%7C+WEB+TECHNOLOGIES." alt="Introduction" />
 </div>
 
-
 <div align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-FF4655?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CLASS-CSE-171717?style=for-the-badge&logo=code" />
-  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-FF4655?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20DEVELOPMENT-FF4655?style=for-the-badge&labelColor=111318" />
+  <img src="https://img.shields.io/badge/DOMAIN-COMPUTER%20SCIENCE-FF4655?style=for-the-badge&labelColor=111318" />
+  <img src="https://img.shields.io/badge/MINDSET-CONTINUOUS%20LEARNING-E6EDF3?style=for-the-badge&labelColor=111318" />
 </div>
 
+---
 
-## ▰ PLAYER / DEVELOPER DOSSIER
+## 01 / ABOUT
 
-> Curious developer, project builder, and competitive player. I enjoy solving problems, experimenting with technology, and improving through consistent practice.
+> Computer Science & Engineering student interested in building useful software, solving problems, and exploring how technology can make everyday tasks simpler.
 
 - 🎓 Computer Science & Engineering student
 - 💻 Interested in software development, Python, databases, and web technologies
-- 🔭 Building projects and learning by doing
-- 🎮 Competitive VALORANT player — Initiator (Fade / Sova)
-- 🤝 Open to collaborating on learning-focused and useful projects
+- 🔭 Learning by building and improving practical projects
+- 🤝 Open to meaningful collaboration and new opportunities
 
-
-## ▰ TECH ARSENAL
+## 02 / TECH STACK
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode&theme=dark" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode&theme=dark" alt="Technology stack" />
 </div>
 
+## 03 / SELECTED PROJECTS
 
-## ▰ FEATURED MISSIONS
+### ◈ FactShield
+**Misinformation analysis and fact-checking platform**
 
-### 🛡️ FactShield
-**WhatsApp-oriented misinformation / fact-checking project**
+A project exploring ways to help users evaluate claims and verify information using text and image-based inputs.
 
-A project exploring ways to help users evaluate claims and check information, with a stack including FastAPI, Python, SQLite, text processing, and OCR-related tools.
+- **Stack:** Python · FastAPI · SQLite · NLP basics · OCR
+- **Repository:** [FactShield](https://github.com/ankit07choco/factShield)
 
-- Python · FastAPI · SQLite · NLP basics · OCR
-- Repository: [FactShield](https://github.com/ankit07choco/factShiled)
+### ◈ Auction Arena
+**Web-based auction management application**
 
-### 🔨 Auction Arena
-**Web-based player auction platform**
+An auction-style web application focused on listing, bidding workflows, and managing application state.
 
-An auction-style web project inspired by competitive gaming, featuring player/team auction flows and bidding logic.
+- **Stack:** HTML · CSS · JavaScript · Firebase
 
-- HTML · CSS · JavaScript · Firebase
-- Designed around team-building, bidding, and auction-state management
+### ◈ WeatherX
+**Weather information application**
 
-### 🌦️ WeatherX
-**Weather information project**
+A weather-focused application designed to make useful weather information easy to access through a simple interface.
 
-A weather-focused application designed to make weather information easy to check through a simple interface.
+- **Focus:** Frontend development · API-driven information
 
-- Weather-focused UI and app functionality
-- Project: WeatherX
+_Additional projects will be added as they are refined and documented._
 
-> More projects will be featured here as they are polished and documented.
+## 04 / DEVELOPMENT HIGHLIGHTS
 
+| AREA | CURRENT WORK |
+|:--|:--|
+| Problem Solving | Practicing programming fundamentals, data structures, and debugging |
+| Project Development | Building and documenting practical applications |
+| Computer Science | Strengthening core CS concepts |
+| Engineering Growth | Exploring tools, frameworks, and development workflows |
 
-## ▰ ACHIEVEMENT UNLOCKS
+## 05 / CURRENT FOCUS
 
-| Insignia | Achievement | Record |
-|:--:|:--|:--|
-| 🧠 | **PROBLEM SOLVER** | Practicing programming fundamentals, CS concepts, and debugging |
-| 🧰 | **PROJECT BUILDER** | Created FactShield, Auction Arena, and WeatherX |
-| 🎓 | **ACADEMIC PROTOCOL** | Pursuing Computer Science & Engineering |
-| 🎯 | **RANKED OPERATIVE** | Reached Immortal rank in VALORANT |
-| 🏁 | **TEAM COMPETITOR** | Participated in organized VALORANT tournaments with a team |
-| 📡 | **UPGRADE IN PROGRESS** | Continuously learning and improving technical skills |
+- [ ] Strengthen data structures and problem-solving fundamentals
+- [ ] Build, document, and ship more projects
+- [ ] Improve database and backend development skills
+- [ ] Explore new tools and technologies
+- [ ] Learn through consistent practice and collaboration
 
-
-## ▰ GITHUB COMBAT RECORD
+## 06 / GITHUB ACTIVITY
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit07choco&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4655&icon_color=FF4655&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choco&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choco&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Most used languages" />
 </div>
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ankit07choco&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
 </div>
 
-
-## ▰ CURRENT OBJECTIVES
-
-- [ ] Strengthen problem-solving and DSA fundamentals
-- [ ] Build, document, and ship more projects
-- [ ] Improve database and backend development skills
-- [ ] Explore new tools and technologies
-- [ ] Keep learning through practice and collaboration
-
-
-## ▰ EXTRA LIFE // VALORANT
+## 07 / CONNECT
 
 <div align="center">
-  <img src="https://img.shields.io/badge/ROLE-INITIATOR-FF4655?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AGENTS-FADE%20%7C%20SOVA-171717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RANK-MILESTONE%20IMMORTAL-FF4655?style=for-the-badge" />
+  <a href="https://github.com/ankit07choco"><img src="https://img.shields.io/badge/GitHub-ankit07choco-FF4655?style=for-the-badge&logo=github&logoColor=white&labelColor=111318" alt="GitHub profile" /></a>
 </div>
-
-**Playstyle:** information first, coordinated decisions, and making space for the team.
-
-
-## ▰ CONNECT
-
-<div align="center">
-  <a href="https://github.com/ankit07choco"><img src="https://img.shields.io/badge/GitHub-ankit07choco-FF4655?style=for-the-badge&logo=github&logoColor=white" /></a>
-</div>
-
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=FF4655&height=3&section=footer" width="100%" />
-  <sub>PROTOCOL // KEEP BUILDING. KEEP IMPROVING. GG.</sub>
+  <sub>DESIGN / DISCIPLINE / DEVELOPMENT — ALWAYS MOVING FORWARD.</sub>
 </div>
