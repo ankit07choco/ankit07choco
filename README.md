@@ -29,27 +29,39 @@
 
 ## 03 / SELECTED PROJECTS
 
-### ◈ FactShield
-**Misinformation analysis and fact-checking platform**
-
-A project exploring ways to help users evaluate claims and verify information using text and image-based inputs.
-
-- **Stack:** Python · FastAPI · SQLite · NLP basics · OCR
-- **Repository:** [FactShield](https://github.com/ankit07choco/factShield)
-
-### ◈ Auction Arena
-**Web-based auction management application**
-
-An auction-style web application focused on listing, bidding workflows, and managing application state.
-
-- **Stack:** HTML · CSS · JavaScript · Firebase
-
-### ◈ WeatherX
-**Weather information application**
-
-A weather-focused application designed to make useful weather information easy to access through a simple interface.
-
-- **Focus:** Frontend development · API-driven information
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>◈ FactShield</h3>
+      <p><strong>Misinformation analysis and fact-checking platform</strong></p>
+      <p>A project exploring ways to help users evaluate claims and verify information using text and image-based inputs.</p>
+      <p><strong>Stack:</strong> Python · FastAPI · SQLite · NLP basics · OCR</p>
+      <a href="https://github.com/ankit07choko/factShiled">
+        <img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>◈ Auction Arena</h3>
+      <p><strong>Web-based auction management application</strong></p>
+      <p>An auction-style web application focused on listings, bidding workflows, and managing application state.</p>
+      <p><strong>Stack:</strong> HTML · CSS · JavaScript · Firebase</p>
+      <a href="https://theauctionarena.vercel.app/">
+        <img src="https://img.shields.io/badge/LIVE%20DEMO-FF4655?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>◈ WeatherX</h3>
+      <p><strong>Weather information application</strong></p>
+      <p>A weather-focused application designed to make useful weather information easy to access through a simple interface.</p>
+      <p><strong>Focus:</strong> Frontend development · API-driven information</p>
+      <a href="https://weather-x-nu.vercel.app/">
+        <img src="https://img.shields.io/badge/EXPLORE%20WEBSITE-FF4655?style=for-the-badge&logo=vercel&logoColor=white" alt="WeatherX live website" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 _Additional projects will be added as they are refined and documented._
 
@@ -73,17 +85,17 @@ _Additional projects will be added as they are refined and documented._
 ## 06 / GITHUB ACTIVITY
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit07choco&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4655&icon_color=FF4655&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choco&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit07choko&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF4655&icon_color=FF4655&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit07choko&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4655&text_color=E6EDF3" alt="Most used languages" />
 </div>
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ankit07choco&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=ankit07choko&hide_border=true&background=0D1117&ring=FF4655&fire=FF4655&currStreakLabel=FF4655&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Contribution streak" />
 </div>
 
 ## 07 / LET'S CONNECT
 
 <div align="center">
-  <a href="https://github.com/ankit07choco">
+  <a href="https://github.com/ankit07choko">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
